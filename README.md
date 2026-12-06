@@ -1,6 +1,10 @@
 # `centaur-t3`: Cross-Platform T3 Code & OMP Control Plane
 
-`t3_orchestration` (`centaur_t3`) is the pure-Python (`uv`, stdlib-only) control plane for **Windows T3 Code** and **Linux compute servers with OMP (`oh-my-pi`)**. It unifies global agent rules, seven cross-provider skills, Hindsight concept-graph memory, and local System-1 (`gemma4:12b`) gating across Antigravity (Gemini), Codex (GPT), Claude, and OMP.
+`centaur_t3` is a pure-Python (`uv`, stdlib-only) control plane for **Windows T3 Code** and **Linux compute servers with OMP (`oh-my-pi`)**. It unifies global agent rules, seven cross-provider skills, Hindsight concept-graph memory, and local System-1 (`gemma4:12b`) gating across Antigravity (Gemini), Codex (GPT), Claude, and OMP.
+
+![Centaur T3 Constellation Architecture](docs/architecture.svg)
+
+*See [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for the full stack breakdown and day-to-day commands.*
 
 ## Repository Layout
 - `centaur_t3/`: Python package & `centaur` CLI (`uv run centaur ...`)
