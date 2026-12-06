@@ -1,0 +1,115 @@
+<svg viewBox="0 0 728 560" width="728" height="560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="T3 Orchestration Constellation Architecture">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .hub-title { font-size: 13px; font-weight: 800; fill: #f1f5f9; text-anchor: middle; }
+    .hub-sub { font-size: 9.8px; fill: #94a3b8; text-anchor: middle; }
+    .n-kicker { font-size: 8.8px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .n-title { font-size: 12.2px; font-weight: 700; fill: #f1f5f9; }
+    .n-model { font-size: 9.5px; fill: #e2e8f0; }
+    .n-sub { font-size: 9.6px; fill: #94a3b8; }
+    .arc-pill { fill: #0f172a; stroke: #334155; stroke-width: 0.9; rx: 4; ry: 4; }
+    .arc-lbl { font-size: 8.6px; font-weight: 600; fill: #cbd5e1; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <marker id="ar1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#60a5fa"/></marker>
+    <marker id="ar2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#34d399"/></marker>
+    <marker id="ar3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#fbbf24"/></marker>
+    <marker id="ar4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L7,4 L0,7 z" fill="#c084fc"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="728" height="560" rx="14" fill="#0b1020"/>
+
+  <!-- Orbital rings & radial web spokes -->
+  <ellipse cx="364" cy="280" rx="248" ry="206" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.7"/>
+  <circle cx="364" cy="280" r="102" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/>
+
+  <g stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.45">
+    <line x1="364" y1="210" x2="364" y2="112"/>
+    <line x1="424" y1="246" x2="488" y2="210"/>
+    <line x1="424" y1="314" x2="488" y2="350"/>
+    <line x1="364" y1="350" x2="364" y2="448"/>
+    <line x1="304" y1="314" x2="240" y2="350"/>
+    <line x1="304" y1="246" x2="240" y2="210"/>
+  </g>
+
+  <!-- REVISE loop -->
+  <path d="M640,330 C658,296 658,266 640,236" fill="none" stroke="#34d399" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ar2)"/>
+  <rect x="615" y="274" width="60" height="15" class="arc-pill"/>
+  <text x="645" y="281.5" class="arc-lbl">REVISE</text>
+
+  <!-- Orbital flow arcs -->
+  <path d="M486,68 Q562,78 584,136" fill="none" stroke="#60a5fa" stroke-width="1.7" marker-end="url(#ar1)"/>
+  <rect x="512" y="82" width="72" height="15" class="arc-pill"/>
+  <text x="548" y="89.5" class="arc-lbl">worktrees</text>
+
+  <path d="M584,234 L584,326" fill="none" stroke="#34d399" stroke-width="1.7" marker-end="url(#ar2)"/>
+  <rect x="542" y="274" width="66" height="15" class="arc-pill"/>
+  <text x="575" y="281.5" class="arc-lbl">raw diff</text>
+
+  <path d="M584,424 Q562,482 492,492" fill="none" stroke="#34d399" stroke-width="1.7" marker-end="url(#ar2)"/>
+  <rect x="510" y="460" width="76" height="15" class="arc-pill"/>
+  <text x="548" y="467.5" class="arc-lbl">eyecheck</text>
+
+  <path d="M236,492 Q166,482 144,426" fill="none" stroke="#fbbf24" stroke-width="1.7" marker-end="url(#ar3)"/>
+  <rect x="134" y="460" width="90" height="15" class="arc-pill"/>
+  <text x="179" y="467.5" class="arc-lbl">shared VRAM</text>
+
+  <path d="M126,328 L126,238" fill="none" stroke="#c084fc" stroke-width="1.7" marker-end="url(#ar4)"/>
+  <rect x="80" y="274" width="92" height="15" class="arc-pill"/>
+  <text x="126" y="281.5" class="arc-lbl">hillclimb log</text>
+
+  <path d="M144,138 Q166,78 240,68" fill="none" stroke="#c084fc" stroke-width="1.7" marker-end="url(#ar4)"/>
+  <rect x="142" y="82" width="78" height="15" class="arc-pill"/>
+  <text x="181" y="89.5" class="arc-lbl">KEEP rules</text>
+
+  <!-- Center Hub -->
+  <circle cx="364" cy="280" r="70" fill="#131c31" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="364" cy="280" r="64" fill="none" stroke="#60a5fa" stroke-width="0.8" opacity="0.35"/>
+  <text x="364" y="266" class="hub-title">You + T3 Code</text>
+  <text x="364" y="284" class="hub-sub">T3_FLOW · 7 Skills · MCP</text>
+  <text x="364" y="300" class="hub-sub">Gemini · OpenAI · Claude</text>
+  <text x="364" y="316" class="hub-sub">uv run centaur</text>
+
+  <!-- 1: Conductor -->
+  <rect x="244" y="20" width="240" height="88" rx="14" fill="#131c31" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="258" y="39" class="n-kicker" fill="#60a5fa">1 · Conductor</text>
+  <text x="258" y="57" class="n-title">Plan &amp; Synthesize</text>
+  <text x="258" y="75" class="n-model mono">gemini-4-neon (high) / Partner</text>
+  <text x="258" y="92" class="n-sub">AMS topologies · ams-debate</text>
+
+  <!-- 2: Builders -->
+  <rect x="488" y="144" width="226" height="88" rx="14" fill="#131c31" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="502" y="163" class="n-kicker" fill="#60a5fa">2 · Builders</text>
+  <text x="502" y="181" class="n-title">OpenAI ↔ Claude</text>
+  <text x="502" y="199" class="n-model mono">sol · astra / opus</text>
+  <text x="502" y="216" class="n-sub">isolated git worktrees · repairs</text>
+
+  <!-- 3: Judge -->
+  <rect x="488" y="330" width="226" height="88" rx="14" fill="#131c31" stroke="#34d399" stroke-width="1.6"/>
+  <text x="502" y="349" class="n-kicker" fill="#34d399">3 · Independent Judge</text>
+  <text x="502" y="367" class="n-title">Cross-Family Audit</text>
+  <text x="502" y="385" class="n-model mono">hydrogen · sol · opus · neon</text>
+  <text x="502" y="402" class="n-sub">family ≠ builder · counterfactual</text>
+
+  <!-- 4: Visual & Local Gate -->
+  <rect x="238" y="452" width="252" height="88" rx="14" fill="#131c31" stroke="#34d399" stroke-width="1.6"/>
+  <text x="252" y="471" class="n-kicker" fill="#34d399">4 · Visual &amp; Local Gate</text>
+  <text x="252" y="489" class="n-title">eyecheck + sys1.py</text>
+  <text x="252" y="507" class="n-model mono">gemma4:12b → terra / Claude</text>
+  <text x="252" y="524" class="n-sub">abstain gate · extract-taste</text>
+
+  <!-- 5: Shared Memory -->
+  <rect x="14" y="330" width="226" height="88" rx="14" fill="#131c31" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="28" y="349" class="n-kicker" fill="#fbbf24">5 · Shared Memory (:8888)</text>
+  <text x="28" y="367" class="n-title">Hindsight Concept Graph</text>
+  <text x="28" y="385" class="n-model mono">pg0 · hs-rerank-1 · gemma4:12b</text>
+  <text x="28" y="402" class="n-sub">0.4s recall · 16K think=off</text>
+
+  <!-- 6: RSI -->
+  <rect x="14" y="144" width="226" height="88" rx="14" fill="#131c31" stroke="#c084fc" stroke-width="1.6"/>
+  <text x="28" y="163" class="n-kicker" fill="#c084fc">6 · Recursive Hillclimb</text>
+  <text x="28" y="181" class="n-title">Harness² Ratchet</text>
+  <text x="28" y="199" class="n-model mono">harness-rsi · [kind:hillclimb]</text>
+  <text x="28" y="216" class="n-sub">blind eval → KEEP graduates</text>
+</svg>

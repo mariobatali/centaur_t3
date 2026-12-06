@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "reposRoot": "../_toolchains/skills/_repos",
+  "targets": [
+    "~/.gemini/config/skills",
+    "~/.claude/skills",
+    "~/.agents/skills"
+  ],
+  "ompTarget": "~/.omp/agent/skills",
+  "skills": [
+    {
+      "name": "ams-debate",
+      "type": "local",
+      "localPath": "skills/ams-debate",
+      "description": "Agent Management Science (AMS) decoupled multi-family exploration and tension-preserving synthesis."
+    },
+    {
+      "name": "ams-judge",
+      "type": "local",
+      "localPath": "skills/ams-judge",
+      "description": "Agent Management Science (AMS) independent cross-family diff/visual audit and counterfactual verification."
+    },
+    {
+      "name": "harness-rsi",
+      "type": "local",
+      "localPath": "skills/harness-rsi",
+      "description": "Harness² × AMS × Hindsight recursive self-improvement loop (INV/DOM propose, blind contrastive probe/select, confounded-safe reflection)."
+    },
+    {
+      "name": "hindsight-memory",
+      "type": "local",
+      "localPath": "skills/hindsight-memory",
+      "description": "AMS-safe curated concept-graph memory and formal hillclimbing ledger rules for the local Hindsight MCP server."
+    },
+    {
+      "name": "socratic-tutor",
+      "type": "git",
+      "repo": "https://github.com/janestreet/agent_skills.git",
+      "repoDir": "janestreet-agent-skills",
+      "branch": "master",
+      "subpath": "socratic-tutor",
+      "description": "Jane Street strict Socratic tutor: diagnostic placement, 0-5 skill map, spaced review, final assessment."
+    },
+    {
+      "name": "avoid-ai-writing",
+      "type": "git",
+      "repo": "https://github.com/conorbronsdon/avoid-ai-writing.git",
+      "repoDir": "avoid-ai-writing",
+      "branch": "main",
+      "subpath": "plugins/avoid-ai-writing/skills/avoid-ai-writing",
+      "description": "Conor Bronsdon avoid-ai-writing skill with full pattern catalog, deterministic detector, and voice profiles."
+    },
+    {
+      "name": "extract-taste",
+      "type": "git",
+      "repo": "https://github.com/ibelick/skills.git",
+      "repoDir": "ibelick-skills",
+      "branch": "main",
+      "subpath": "skills/extract-taste",
+      "description": "Extract palette, typography, and components from a visual reference into a coded canvas."
+    }
+  ]
+}
